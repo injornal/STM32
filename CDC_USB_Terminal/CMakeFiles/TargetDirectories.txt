@@ -1,0 +1,7 @@
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/CMakeFiles/CDC_USB_Terminal.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/CMakeFiles/edit_cache.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/CMakeFiles/rebuild_cache.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

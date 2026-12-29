@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake_install.cmake",
+		"/Users/kostiantynbabich/Programming/STM32/CDC_USB_Terminal/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
